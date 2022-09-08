@@ -2,7 +2,7 @@
 Main class of LUtils. Can be accessed with global variable `lutils`.
 
 ---
-* `file` ([Reference](https://github.com/lexize/lutils/wiki/Placeholder))\
+* `file` ([Reference](https://github.com/lexize/lutils/wiki/LUtilsFile-reference))\
    LUtils submodule used for work with files and folders inside your avatar data folder. Always **NIL** if script runner isn't host.
 * `regex` ([Reference](https://github.com/lexize/lutils/wiki/Placeholder))\
    LUtils submodule used for work with Regex in Figura scripts.
