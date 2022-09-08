@@ -22,7 +22,7 @@ If you'll not specify charset, default (UTF8) will be used.
 `openWriteStream(String filepath, [Boolean append])`: [LUtilsOutputStream](Placeholder)\
 Opens output stream for specified file.
 
-`openReadStream(String filepath)`: [LUtilsInputStream](Placeholder)\
+`openReadStream(String filepath)`: [LUtilsInputStream](https://github.com/lexize/lutils/wiki/LUtilsInputStream-reference)\
 Opens input stream for specified file.
 
 `remove(String path)`: Boolean\
