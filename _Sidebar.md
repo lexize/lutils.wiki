@@ -1,5 +1,5 @@
 * [lutils](https://github.com/lexize/lutils/wiki/LUtils-reference)
-  * file
+  * [file](https://github.com/lexize/lutils/wiki/LUtilsFile-reference)
     * input_stream
     * output_stream
   * json
