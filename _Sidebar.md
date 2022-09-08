@@ -1,6 +1,6 @@
 * [lutils](https://github.com/lexize/lutils/wiki/LUtils-reference)
   * [file](https://github.com/lexize/lutils/wiki/LUtilsFile-reference)
-    * input_stream
+    * [input_stream](https://github.com/lexize/lutils/wiki/LUtilsInputStream-reference)
     * output_stream
   * [json](https://github.com/lexize/lutils/wiki/LUtilsJson-reference)
   * regex
