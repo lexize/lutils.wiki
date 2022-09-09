@@ -3,7 +3,7 @@
     * [input_stream](https://github.com/lexize/lutils/wiki/LUtilsInputStream-reference)
     * [output_stream](https://github.com/lexize/lutils/wiki/LUtilsOutputStream-reference)
   * [json](https://github.com/lexize/lutils/wiki/LUtilsJson-reference)
-  * regex
+  * [regex](https://github.com/lexize/lutils/wiki/LUtilsRegex-reference)
     * regex_match
     * regex_group
   * misc
