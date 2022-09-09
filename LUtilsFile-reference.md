@@ -19,7 +19,7 @@ Reading text from file.\
 You also can specify charset id (can be found in [LUtilsMisc](Placeholder))\
 If you'll not specify charset, default (UTF8) will be used.
 
-`openWriteStream(String filepath, [Boolean append])`: [LUtilsOutputStream](Placeholder)\
+`openWriteStream(String filepath, [Boolean append])`: [LUtilsOutputStream](https://github.com/lexize/lutils/wiki/LUtilsOutputStream-reference)\
 Opens output stream for specified file.
 
 `openReadStream(String filepath)`: [LUtilsInputStream](https://github.com/lexize/lutils/wiki/LUtilsInputStream-reference)\
