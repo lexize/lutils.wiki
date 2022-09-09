@@ -14,7 +14,7 @@ Return amount of bytes that was skipped.
 Resets stream position.
 
 `close()`\
-Closing stream.
+Closes stream.
 
 ---
 How to use:
