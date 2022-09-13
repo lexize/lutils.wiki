@@ -5,5 +5,5 @@
   * [json](https://github.com/lexize/lutils/wiki/LUtilsJson-reference)
   * [regex](https://github.com/lexize/lutils/wiki/LUtilsRegex-reference)
     * [regex_match](https://github.com/lexize/lutils/wiki/LUtilsRegexMatch-reference)
-    * [regex_group](https://github.com/lexize/lutils/wiki/LUtilsRegexGroup-reference)
+      * [regex_group](https://github.com/lexize/lutils/wiki/LUtilsRegexGroup-reference)
   * misc
