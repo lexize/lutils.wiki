@@ -12,5 +12,5 @@ Returns start index of match.
 `end()`: Integer\
 Returns end index of match.
 
-`groups()`: LUtilsRegexGroup[]\
+`groups()`: [LUtilsRegexGroup](https://github.com/lexize/lutils/wiki/LUtilsRegexGroup-reference)[]\
 Return groups in this match.
