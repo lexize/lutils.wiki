@@ -5,7 +5,7 @@ LUtils submodule that provides functions to work with Regex in Figura.
 `isMatches(String pattern, String input)`: Boolean\
 Returns true if string matches specified pattern.
 
-`matches(String pattern, String input, [Integer flags])`: LUtilsRegexMatch[]\
+`matches(String pattern, String input, [Integer flags])`: (LUtilsRegexMatch)[https://github.com/lexize/lutils/wiki/LUtilsRegexMatch-reference][]\
 Return table with all matches inside input.
 
 `replace(String pattern, String input, Object replaceValue, [Integer flags])`: String\
